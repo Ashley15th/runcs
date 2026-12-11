@@ -1,13 +1,45 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>runcs</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Runcs</title>
+</head>
+
+<body>
+  <header class="top-bar">
+    <h1 id="screen-title">Home</h1>
+  </header>
+
+  <main>
+    <section id="home" class="screen">
+      <p>Due soon and overdue services will show here.</p>
+    </section>
+    <section id="services" class="screen" hidden>
+      <p>service history will show here</p>
+    </section>
+    <section id="store" class="screen" hidden>
+      <p> the store room items will show here</p>
+    </section>
+    <section id="reports" class="screen" hidden>
+      <p>usage and expenses reports will show here</p>
+    </section>
+    <section id="settings" class="screen" hidden>
+      <p>Car's details and service intervals will show here.</p>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button data-screen="home" class="active">Home</button>
+    <button data-screen="services">Services</button>
+    <button data-screen="store">Store</button>
+    <button data-screen="reports">Reports</button>
+    <button data-screen="settings">Settings</button>
+  </nav>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
 </html>
